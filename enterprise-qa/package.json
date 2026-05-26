@@ -1,0 +1,12 @@
+{
+  "name": "enterprise-qa-skill",
+  "version": "1.0.0",
+  "description": "企业智能问答助手 Skill",
+  "main": "qa_skill/index.js",
+  "scripts": {
+    "start": "node qa_skill/main.js",
+    "test": "node tests/run.js"
+  },
+  "keywords": ["enterprise", "qa", "skill"],
+  "license": "MIT"
+}
